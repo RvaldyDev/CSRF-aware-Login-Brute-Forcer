@@ -37,4 +37,4 @@ def brute_force(url, userlist_path, wordlist_path, error):
 
     print(sep)
 
-brute_force("http://satu.ummi.test/pages/login.php", "userlist.txt", "passwordlist.txt", "Username atau password salah")
+brute_force("http://KlikMart.test/pages/login.php", "userlist.txt", "passwordlist.txt", "Username atau password salah")
